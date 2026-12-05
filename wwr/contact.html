@@ -58,17 +58,21 @@
                 <fieldset class="form-row purpose-group">
                     <legend>Message Purpose</legend>
                     <div class="radio-options">
-                        <label>
-                            <input type="radio" name="message_purpose" value="general-inquiry"
+                        <label for="general-inquiry">
+                            <input type="radio" id="general-inquiry" name="purpose" value="general"
                               checked>
                             General Inquiry
                         </label>
-                        <label>
-                            <input type="radio" name="message_purpose" value="reservation-question">
+
+                        <label for="reservation-question">
+                            <input type="radio" id="reservation-question" name="purpose"
+                              value="reservation">
                             Reservation Question
                         </label>
-                        <label>
-                            <input type="radio" name="message_purpose" value="website-suggestion">
+
+                        <label for="website-suggestion">
+                            <input type="radio" id="website-suggestion" name="purpose"
+                              value="suggestion">
                             Website Suggestion
                         </label>
                     </div>
